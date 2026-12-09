@@ -11,7 +11,8 @@
     "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&h=900&q=88",
     "image_alt": "Men's Denim Jacket product photograph",
     "image_source": "Unsplash",
-    "tag": "Bestseller"
+    "tag": "Bestseller",
+    "gender": "male"
   },
   {
     "id": "PRD002",
@@ -25,7 +26,8 @@
     "image": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=900&h=900&q=88",
     "image_alt": "Women's Floral Summer Dress product photograph",
     "image_source": "Unsplash",
-    "tag": "Trending"
+    "tag": "Trending",
+    "gender": "female"
   },
   {
     "id": "PRD003",
@@ -39,7 +41,8 @@
     "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&h=900&q=88",
     "image_alt": "Classic Cotton T-Shirt product photograph",
     "image_source": "Unsplash",
-    "tag": "Everyday pick"
+    "tag": "Everyday pick",
+    "gender": "unisex"
   },
   {
     "id": "PRD004",
@@ -53,7 +56,8 @@
     "image": "https://images.unsplash.com/photo-1622560480605-d83c853bc5c3?auto=format&fit=crop&w=900&h=900&q=88",
     "image_alt": "Urban Travel Backpack product photograph",
     "image_source": "Unsplash",
-    "tag": "Popular"
+    "tag": "Popular",
+    "gender": "unisex"
   },
   {
     "id": "PRD005",
@@ -67,7 +71,8 @@
     "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&h=900&q=88",
     "image_alt": "Casual Pullover Hoodie product photograph",
     "image_source": "Unsplash",
-    "tag": "New"
+    "tag": "New",
+    "gender": "unisex"
   },
   {
     "id": "PRD006",
@@ -81,7 +86,8 @@
     "image": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=900&h=900&q=88",
     "image_alt": "Classic Black Sunglasses product photograph",
     "image_source": "Unsplash",
-    "tag": "Summer pick"
+    "tag": "Summer pick",
+    "gender": "unisex"
   },
   {
     "id": "PRD007",
@@ -347,7 +353,8 @@
     "image": "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=900&h=900&q=88",
     "image_alt": "Women's Casual Linen Shirt product photograph",
     "image_source": "Unsplash",
-    "tag": "New arrival"
+    "tag": "New arrival",
+    "gender": "female"
   },
   {
     "id": "PRD026",
@@ -361,7 +368,8 @@
     "image": "https://images.unsplash.com/photo-1517438476312-10d79c077509?auto=format&fit=crop&w=900&h=900&q=88",
     "image_alt": "Men's Slim Fit Chinos product photograph",
     "image_source": "Unsplash",
-    "tag": "Popular"
+    "tag": "Popular",
+    "gender": "male"
   },
   {
     "id": "PRD027",
@@ -557,7 +565,8 @@
     "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&h=900&q=88",
     "image_alt": "Sports Running T-Shirt product photograph",
     "image_source": "Unsplash",
-    "tag": "New arrival"
+    "tag": "New arrival",
+    "gender": "male"
   },
   {
     "id": "PRD041",
@@ -614,5 +623,197 @@
     "image_alt": "Children's Storybook Set product photograph",
     "image_source": "Unsplash",
     "tag": "Gift pick"
+  },
+  {
+    "id": "PRD045",
+    "name": "Men's Classic Oxford Shirt",
+    "category_id": "CAT001",
+    "gender": "male",
+    "price": 1299,
+    "mrp": 2100,
+    "discount_percent": 38,
+    "rating": 4.5,
+    "active": true,
+    "image": "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=1000&h=1000&q=90",
+    "image_alt": "Men's Classic Oxford Shirt product photograph",
+    "image_source": "Unsplash",
+    "tag": "New arrival",
+    "description": "Men's Classic Oxford Shirt. Fashion item for the QUICK SHOPPING virtual wardrobe."
+  },
+  {
+    "id": "PRD046",
+    "name": "Men's Relaxed Fit Cargo Trousers",
+    "category_id": "CAT001",
+    "gender": "male",
+    "price": 1499,
+    "mrp": 2500,
+    "discount_percent": 40,
+    "rating": 4.5,
+    "active": true,
+    "image": "https://images.unsplash.com/photo-1517445312882-bc9910d016b7?auto=format&fit=crop&w=1000&h=1000&q=90",
+    "image_alt": "Men's Relaxed Fit Cargo Trousers product photograph",
+    "image_source": "Unsplash",
+    "tag": "New arrival",
+    "description": "Men's Relaxed Fit Cargo Trousers. Fashion item for the QUICK SHOPPING virtual wardrobe."
+  },
+  {
+    "id": "PRD047",
+    "name": "Men's Minimal Bomber Jacket",
+    "category_id": "CAT001",
+    "gender": "male",
+    "price": 2199,
+    "mrp": 3600,
+    "discount_percent": 39,
+    "rating": 4.5,
+    "active": true,
+    "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=1000&h=1000&q=90",
+    "image_alt": "Men's Minimal Bomber Jacket product photograph",
+    "image_source": "Unsplash",
+    "tag": "New arrival",
+    "description": "Men's Minimal Bomber Jacket. Fashion item for the QUICK SHOPPING virtual wardrobe."
+  },
+  {
+    "id": "PRD048",
+    "name": "Men's Graphic Streetwear Tee",
+    "category_id": "CAT001",
+    "gender": "male",
+    "price": 799,
+    "mrp": 1300,
+    "discount_percent": 39,
+    "rating": 4.5,
+    "active": true,
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=1000&h=1000&q=90",
+    "image_alt": "Men's Graphic Streetwear Tee product photograph",
+    "image_source": "Unsplash",
+    "tag": "New arrival",
+    "description": "Men's Graphic Streetwear Tee. Fashion item for the QUICK SHOPPING virtual wardrobe."
+  },
+  {
+    "id": "PRD049",
+    "name": "Men's Navy Casual Blazer",
+    "category_id": "CAT001",
+    "gender": "male",
+    "price": 2799,
+    "mrp": 4600,
+    "discount_percent": 39,
+    "rating": 4.5,
+    "active": true,
+    "image": "https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=1000&h=1000&q=90",
+    "image_alt": "Men's Navy Casual Blazer product photograph",
+    "image_source": "Unsplash",
+    "tag": "New arrival",
+    "description": "Men's Navy Casual Blazer. Fashion item for the QUICK SHOPPING virtual wardrobe."
+  },
+  {
+    "id": "PRD050",
+    "name": "Men's Classic Denim Jeans",
+    "category_id": "CAT001",
+    "gender": "male",
+    "price": 1599,
+    "mrp": 2600,
+    "discount_percent": 39,
+    "rating": 4.5,
+    "active": true,
+    "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=1000&h=1000&q=90",
+    "image_alt": "Men's Classic Denim Jeans product photograph",
+    "image_source": "Unsplash",
+    "tag": "New arrival",
+    "description": "Men's Classic Denim Jeans. Fashion item for the QUICK SHOPPING virtual wardrobe."
+  },
+  {
+    "id": "PRD051",
+    "name": "Women's Floral Midi Dress",
+    "category_id": "CAT001",
+    "gender": "female",
+    "price": 1699,
+    "mrp": 2800,
+    "discount_percent": 39,
+    "rating": 4.5,
+    "active": true,
+    "image": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1000&h=1000&q=90",
+    "image_alt": "Women's Floral Midi Dress product photograph",
+    "image_source": "Unsplash",
+    "tag": "New arrival",
+    "description": "Women's Floral Midi Dress. Fashion item for the QUICK SHOPPING virtual wardrobe."
+  },
+  {
+    "id": "PRD052",
+    "name": "Women's Soft Knit Cardigan",
+    "category_id": "CAT001",
+    "gender": "female",
+    "price": 1399,
+    "mrp": 2300,
+    "discount_percent": 39,
+    "rating": 4.5,
+    "active": true,
+    "image": "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=1000&h=1000&q=90",
+    "image_alt": "Women's Soft Knit Cardigan product photograph",
+    "image_source": "Unsplash",
+    "tag": "New arrival",
+    "description": "Women's Soft Knit Cardigan. Fashion item for the QUICK SHOPPING virtual wardrobe."
+  },
+  {
+    "id": "PRD053",
+    "name": "Women's High-Waist Wide-Leg Trousers",
+    "category_id": "CAT001",
+    "gender": "female",
+    "price": 1499,
+    "mrp": 2500,
+    "discount_percent": 40,
+    "rating": 4.5,
+    "active": true,
+    "image": "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=1000&h=1000&q=90",
+    "image_alt": "Women's High-Waist Wide-Leg Trousers product photograph",
+    "image_source": "Unsplash",
+    "tag": "New arrival",
+    "description": "Women's High-Waist Wide-Leg Trousers. Fashion item for the QUICK SHOPPING virtual wardrobe."
+  },
+  {
+    "id": "PRD054",
+    "name": "Women's Cropped Denim Jacket",
+    "category_id": "CAT001",
+    "gender": "female",
+    "price": 1899,
+    "mrp": 3100,
+    "discount_percent": 39,
+    "rating": 4.5,
+    "active": true,
+    "image": "https://images.unsplash.com/photo-1543076447-215ad9ba6923?auto=format&fit=crop&w=1000&h=1000&q=90",
+    "image_alt": "Women's Cropped Denim Jacket product photograph",
+    "image_source": "Unsplash",
+    "tag": "New arrival",
+    "description": "Women's Cropped Denim Jacket. Fashion item for the QUICK SHOPPING virtual wardrobe."
+  },
+  {
+    "id": "PRD055",
+    "name": "Women's Satin Evening Top",
+    "category_id": "CAT001",
+    "gender": "female",
+    "price": 1199,
+    "mrp": 2000,
+    "discount_percent": 40,
+    "rating": 4.5,
+    "active": true,
+    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1000&h=1000&q=90",
+    "image_alt": "Women's Satin Evening Top product photograph",
+    "image_source": "Unsplash",
+    "tag": "New arrival",
+    "description": "Women's Satin Evening Top. Fashion item for the QUICK SHOPPING virtual wardrobe."
+  },
+  {
+    "id": "PRD056",
+    "name": "Women's Pleated Midi Skirt",
+    "category_id": "CAT001",
+    "gender": "female",
+    "price": 1299,
+    "mrp": 2100,
+    "discount_percent": 38,
+    "rating": 4.5,
+    "active": true,
+    "image": "https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?auto=format&fit=crop&w=1000&h=1000&q=90",
+    "image_alt": "Women's Pleated Midi Skirt product photograph",
+    "image_source": "Unsplash",
+    "tag": "New arrival",
+    "description": "Women's Pleated Midi Skirt. Fashion item for the QUICK SHOPPING virtual wardrobe."
   }
 ]
