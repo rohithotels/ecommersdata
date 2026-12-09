@@ -1,1 +1,178 @@
-[]
+[
+  {
+    "id": "PRD001",
+    "name": "Men Denim Jacket",
+    "category_id": "CAT001",
+    "price": 1499,
+    "mrp": 2499,
+    "discount_percent": 40,
+    "rating": 4.5,
+    "image": "pictures/products/fashion.jpg",
+    "active": true
+  },
+  {
+    "id": "PRD002",
+    "name": "Women's Summer Dress",
+    "category_id": "CAT001",
+    "price": 999,
+    "mrp": 1999,
+    "discount_percent": 50,
+    "rating": 4.6,
+    "image": "pictures/products/fashion.jpg",
+    "active": true
+  },
+  {
+    "id": "PRD003",
+    "name": "Classic Running Shoes",
+    "category_id": "CAT004",
+    "price": 2299,
+    "mrp": 3499,
+    "discount_percent": 34,
+    "rating": 4.4,
+    "image": "pictures/products/sports.jpg",
+    "active": true
+  },
+  {
+    "id": "PRD004",
+    "name": "Wireless Headphones",
+    "category_id": "CAT003",
+    "price": 1299,
+    "mrp": 2999,
+    "discount_percent": 57,
+    "rating": 4.5,
+    "image": "pictures/products/electronics.jpg",
+    "active": true
+  },
+  {
+    "id": "PRD005",
+    "name": "Smartphone 128GB",
+    "category_id": "CAT002",
+    "price": 14999,
+    "mrp": 18999,
+    "discount_percent": 21,
+    "rating": 4.7,
+    "image": "pictures/products/mobile.jpg",
+    "active": true
+  },
+  {
+    "id": "PRD006",
+    "name": "Smart Watch",
+    "category_id": "CAT003",
+    "price": 2999,
+    "mrp": 4999,
+    "discount_percent": 40,
+    "rating": 4.6,
+    "image": "pictures/products/electronics.jpg",
+    "active": true
+  },
+  {
+    "id": "PRD007",
+    "name": "Cricket Bat",
+    "category_id": "CAT004",
+    "price": 1499,
+    "mrp": 2499,
+    "discount_percent": 40,
+    "rating": 4.3,
+    "image": "pictures/products/sports.jpg",
+    "active": true
+  },
+  {
+    "id": "PRD008",
+    "name": "Atomic Habits",
+    "category_id": "CAT005",
+    "price": 399,
+    "mrp": 699,
+    "discount_percent": 43,
+    "rating": 4.8,
+    "image": "pictures/products/books.jpg",
+    "active": true
+  },
+  {
+    "id": "PRD009",
+    "name": "Bluetooth Speaker",
+    "category_id": "CAT003",
+    "price": 1899,
+    "mrp": 2999,
+    "discount_percent": 37,
+    "rating": 4.4,
+    "image": "pictures/products/electronics.jpg",
+    "active": true
+  },
+  {
+    "id": "PRD010",
+    "name": "Casual Backpack",
+    "category_id": "CAT001",
+    "price": 1199,
+    "mrp": 1799,
+    "discount_percent": 33,
+    "rating": 4.2,
+    "image": "pictures/products/fashion.jpg",
+    "active": true
+  },
+  {
+    "id": "PRD011",
+    "name": "Wireless Earbuds",
+    "category_id": "CAT003",
+    "price": 999,
+    "mrp": 1999,
+    "discount_percent": 50,
+    "rating": 4.5,
+    "image": "pictures/products/electronics.jpg",
+    "active": true
+  },
+  {
+    "id": "PRD012",
+    "name": "Football Size 5",
+    "category_id": "CAT004",
+    "price": 799,
+    "mrp": 1299,
+    "discount_percent": 38,
+    "rating": 4.6,
+    "image": "pictures/products/sports.jpg",
+    "active": true
+  },
+  {
+    "id": "PRD013",
+    "name": "The Alchemist",
+    "category_id": "CAT005",
+    "price": 299,
+    "mrp": 399,
+    "discount_percent": 25,
+    "rating": 4.7,
+    "image": "pictures/products/books.jpg",
+    "active": true
+  },
+  {
+    "id": "PRD014",
+    "name": "Android Smartphone",
+    "category_id": "CAT002",
+    "price": 11999,
+    "mrp": 15999,
+    "discount_percent": 25,
+    "rating": 4.4,
+    "image": "pictures/products/mobile.jpg",
+    "active": true
+  },
+  {
+    "id": "PRD015",
+    "name": "Laptop 15.6 inch",
+    "category_id": "CAT003",
+    "price": 45999,
+    "mrp": 55999,
+    "discount_percent": 18,
+    "rating": 4.6,
+    "image": "pictures/products/electronics.jpg",
+    "active": true
+  },
+  {
+    "id": "PRD016",
+    "name": "Yoga Mat",
+    "category_id": "CAT004",
+    "price": 699,
+    "mrp": 999,
+    "discount_percent": 30,
+    "rating": 4.5,
+    "image": "pictures/products/sports.jpg",
+    "active": true
+  }
+]
