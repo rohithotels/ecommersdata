@@ -1,1 +1,37 @@
-[]
+[
+  {
+    "id": "CAT001",
+    "name": "Fashion",
+    "slug": "fashion",
+    "image": "pictures/products/fashion.jpg",
+    "active": true
+  },
+  {
+    "id": "CAT002",
+    "name": "Mobile",
+    "slug": "mobile",
+    "image": "pictures/products/mobile.jpg",
+    "active": true
+  },
+  {
+    "id": "CAT003",
+    "name": "Electronics",
+    "slug": "electronics",
+    "image": "pictures/products/electronics.jpg",
+    "active": true
+  },
+  {
+    "id": "CAT004",
+    "name": "Sports",
+    "slug": "sports",
+    "image": "pictures/products/sports.jpg",
+    "active": true
+  },
+  {
+    "id": "CAT005",
+    "name": "Books",
+    "slug": "books",
+    "image": "pictures/products/books.jpg",
+    "active": true
+  }
+]
