@@ -12,12 +12,15 @@
     "image_alt": "Men's Denim Jacket product photograph",
     "image_source": "Unsplash",
     "tag": "Bestseller",
-    "gender": "male"
+    "gender": "male",
+    "catalog_group": "mens-clothing",
+    "description": "Men's Denim Jacket — a selected QUICK SHOPPING product for everyday use.",
+    "brand": "QUICK STYLE"
   },
   {
     "id": "PRD002",
     "name": "Women's Floral Summer Dress",
-    "category_id": "CAT001",
+    "category_id": "CAT008",
     "price": 1199,
     "mrp": 2199,
     "discount_percent": 45,
@@ -27,7 +30,10 @@
     "image_alt": "Women's Floral Summer Dress product photograph",
     "image_source": "Unsplash",
     "tag": "Trending",
-    "gender": "female"
+    "gender": "female",
+    "catalog_group": "womens-clothing",
+    "description": "Women's Floral Summer Dress — a selected QUICK SHOPPING product for everyday use.",
+    "brand": "QUICK STYLE"
   },
   {
     "id": "PRD003",
@@ -42,12 +48,15 @@
     "image_alt": "Classic Cotton T-Shirt product photograph",
     "image_source": "Unsplash",
     "tag": "Everyday pick",
-    "gender": "unisex"
+    "gender": "male",
+    "catalog_group": "mens-clothing",
+    "description": "Classic Cotton T-Shirt — a selected QUICK SHOPPING product for everyday use.",
+    "brand": "QUICK STYLE"
   },
   {
     "id": "PRD004",
     "name": "Urban Travel Backpack",
-    "category_id": "CAT001",
+    "category_id": "CAT007",
     "price": 1299,
     "mrp": 1999,
     "discount_percent": 35,
@@ -57,7 +66,10 @@
     "image_alt": "Urban Travel Backpack product photograph",
     "image_source": "Unsplash",
     "tag": "Popular",
-    "gender": "unisex"
+    "gender": null,
+    "catalog_group": "other",
+    "description": "Urban Travel Backpack — a selected QUICK SHOPPING product for everyday use.",
+    "brand": "QUICK SHOPPING"
   },
   {
     "id": "PRD005",
@@ -72,12 +84,15 @@
     "image_alt": "Casual Pullover Hoodie product photograph",
     "image_source": "Unsplash",
     "tag": "New",
-    "gender": "unisex"
+    "gender": "male",
+    "catalog_group": "mens-clothing",
+    "description": "Casual Pullover Hoodie — a selected QUICK SHOPPING product for everyday use.",
+    "brand": "QUICK STYLE"
   },
   {
     "id": "PRD006",
     "name": "Classic Black Sunglasses",
-    "category_id": "CAT001",
+    "category_id": "CAT007",
     "price": 699,
     "mrp": 1199,
     "discount_percent": 42,
@@ -87,11 +102,14 @@
     "image_alt": "Classic Black Sunglasses product photograph",
     "image_source": "Unsplash",
     "tag": "Summer pick",
-    "gender": "unisex"
+    "gender": null,
+    "catalog_group": "other",
+    "description": "Classic Black Sunglasses — a selected QUICK SHOPPING product for everyday use.",
+    "brand": "QUICK SHOPPING"
   },
   {
     "id": "PRD007",
-    "name": "Smartphone 128GB",
+    "name": "QUICK Nova 5G 128GB",
     "category_id": "CAT002",
     "price": 14999,
     "mrp": 18999,
@@ -101,11 +119,15 @@
     "image": "https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?auto=format&fit=crop&w=900&h=900&q=88",
     "image_alt": "Smartphone 128GB product photograph",
     "image_source": "Unsplash",
-    "tag": "Featured"
+    "tag": "Featured",
+    "gender": null,
+    "catalog_group": "smartphones",
+    "brand": "QUICK",
+    "description": "A sleek everyday 5G smartphone with 128GB storage."
   },
   {
     "id": "PRD008",
-    "name": "Android Smartphone Pro",
+    "name": "QUICK Edge Pro 256GB",
     "category_id": "CAT002",
     "price": 18999,
     "mrp": 23999,
@@ -115,7 +137,11 @@
     "image": "https://images.unsplash.com/photo-1629494893504-d41e26a02631?auto=format&fit=crop&w=900&h=900&q=88",
     "image_alt": "Android Smartphone Pro product photograph",
     "image_source": "Unsplash",
-    "tag": "New arrival"
+    "tag": "New arrival",
+    "gender": null,
+    "catalog_group": "smartphones",
+    "brand": "QUICK",
+    "description": "A premium-style 5G smartphone with 256GB storage."
   },
   {
     "id": "PRD009",
@@ -129,7 +155,11 @@
     "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=900&h=900&q=88",
     "image_alt": "Wireless Headphones product photograph",
     "image_source": "Unsplash",
-    "tag": "Bestseller"
+    "tag": "Bestseller",
+    "gender": null,
+    "catalog_group": "other",
+    "description": "Wireless Headphones — a selected QUICK SHOPPING product for everyday use.",
+    "brand": "QUICK SHOPPING"
   },
   {
     "id": "PRD010",
@@ -143,7 +173,11 @@
     "image": "https://images.unsplash.com/photo-1624096104992-9b4fa3a279dd?auto=format&fit=crop&w=900&h=900&q=88",
     "image_alt": "Smart Watch product photograph",
     "image_source": "Unsplash",
-    "tag": "Trending"
+    "tag": "Trending",
+    "gender": null,
+    "catalog_group": "other",
+    "description": "Smart Watch — a selected QUICK SHOPPING product for everyday use.",
+    "brand": "QUICK SHOPPING"
   },
   {
     "id": "PRD011",
@@ -157,7 +191,11 @@
     "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=900&h=900&q=88",
     "image_alt": "Slim Laptop 15.6 inch product photograph",
     "image_source": "Unsplash",
-    "tag": "Featured"
+    "tag": "Featured",
+    "gender": null,
+    "catalog_group": "other",
+    "description": "Slim Laptop 15.6 inch — a selected QUICK SHOPPING product for everyday use.",
+    "brand": "QUICK SHOPPING"
   },
   {
     "id": "PRD012",
@@ -171,7 +209,11 @@
     "image": "https://images.unsplash.com/photo-1589003077984-894e133dabab?auto=format&fit=crop&w=900&h=900&q=88",
     "image_alt": "Portable Bluetooth Speaker product photograph",
     "image_source": "Unsplash",
-    "tag": "Hot deal"
+    "tag": "Hot deal",
+    "gender": null,
+    "catalog_group": "other",
+    "description": "Portable Bluetooth Speaker — a selected QUICK SHOPPING product for everyday use.",
+    "brand": "QUICK SHOPPING"
   },
   {
     "id": "PRD013",
@@ -185,7 +227,11 @@
     "image": "https://images.unsplash.com/photo-1753973169894-ba4ebd59aff7?auto=format&fit=crop&w=900&h=900&q=88",
     "image_alt": "True Wireless Earbuds product photograph",
     "image_source": "Unsplash",
-    "tag": "Popular"
+    "tag": "Popular",
+    "gender": null,
+    "catalog_group": "other",
+    "description": "True Wireless Earbuds — a selected QUICK SHOPPING product for everyday use.",
+    "brand": "QUICK SHOPPING"
   },
   {
     "id": "PRD014",
@@ -199,12 +245,16 @@
     "image": "https://images.unsplash.com/photo-1701120286250-228b6bba9f8d?auto=format&fit=crop&w=900&h=900&q=88",
     "image_alt": "Digital Camera product photograph",
     "image_source": "Unsplash",
-    "tag": "Creator pick"
+    "tag": "Creator pick",
+    "gender": null,
+    "catalog_group": "other",
+    "description": "Digital Camera — a selected QUICK SHOPPING product for everyday use.",
+    "brand": "QUICK SHOPPING"
   },
   {
     "id": "PRD015",
     "name": "Minimal Analog Watch",
-    "category_id": "CAT003",
+    "category_id": "CAT007",
     "price": 1599,
     "mrp": 2499,
     "discount_percent": 36,
@@ -213,7 +263,11 @@
     "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&h=900&q=88",
     "image_alt": "Minimal Analog Watch product photograph",
     "image_source": "Unsplash",
-    "tag": "Classic"
+    "tag": "Classic",
+    "gender": null,
+    "catalog_group": "other",
+    "description": "Minimal Analog Watch — a selected QUICK SHOPPING product for everyday use.",
+    "brand": "QUICK SHOPPING"
   },
   {
     "id": "PRD016",
@@ -227,7 +281,11 @@
     "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&h=900&q=88",
     "image_alt": "Running Shoes product photograph",
     "image_source": "Unsplash",
-    "tag": "Bestseller"
+    "tag": "Bestseller",
+    "gender": null,
+    "catalog_group": "other",
+    "description": "Running Shoes — a selected QUICK SHOPPING product for everyday use.",
+    "brand": "QUICK SHOPPING"
   },
   {
     "id": "PRD017",
@@ -241,7 +299,11 @@
     "image": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&w=900&h=900&q=88",
     "image_alt": "Cricket Bat product photograph",
     "image_source": "Unsplash",
-    "tag": "Popular"
+    "tag": "Popular",
+    "gender": null,
+    "catalog_group": "other",
+    "description": "Cricket Bat — a selected QUICK SHOPPING product for everyday use.",
+    "brand": "QUICK SHOPPING"
   },
   {
     "id": "PRD018",
@@ -255,7 +317,11 @@
     "image": "https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=900&h=900&q=88",
     "image_alt": "Football Size 5 product photograph",
     "image_source": "Unsplash",
-    "tag": "Top rated"
+    "tag": "Top rated",
+    "gender": null,
+    "catalog_group": "other",
+    "description": "Football Size 5 — a selected QUICK SHOPPING product for everyday use.",
+    "brand": "QUICK SHOPPING"
   },
   {
     "id": "PRD019",
@@ -269,7 +335,11 @@
     "image": "https://images.unsplash.com/photo-1592432678016-e910b452f9a2?auto=format&fit=crop&w=900&h=900&q=88",
     "image_alt": "Premium Yoga Mat product photograph",
     "image_source": "Unsplash",
-    "tag": "Fitness pick"
+    "tag": "Fitness pick",
+    "gender": null,
+    "catalog_group": "other",
+    "description": "Premium Yoga Mat — a selected QUICK SHOPPING product for everyday use.",
+    "brand": "QUICK SHOPPING"
   },
   {
     "id": "PRD020",
@@ -283,7 +353,11 @@
     "image": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=900&h=900&q=88",
     "image_alt": "Atomic Habits product photograph",
     "image_source": "Unsplash",
-    "tag": "Bestseller"
+    "tag": "Bestseller",
+    "gender": null,
+    "catalog_group": "other",
+    "description": "Atomic Habits — a selected QUICK SHOPPING product for everyday use.",
+    "brand": "QUICK SHOPPING"
   },
   {
     "id": "PRD021",
@@ -297,7 +371,11 @@
     "image": "https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=900&h=900&q=88",
     "image_alt": "The Alchemist product photograph",
     "image_source": "Unsplash",
-    "tag": "Reader favourite"
+    "tag": "Reader favourite",
+    "gender": null,
+    "catalog_group": "other",
+    "description": "The Alchemist — a selected QUICK SHOPPING product for everyday use.",
+    "brand": "QUICK SHOPPING"
   },
   {
     "id": "PRD022",
@@ -311,26 +389,16 @@
     "image": "https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=900&h=900&q=88",
     "image_alt": "Hardcover Notebook Set product photograph",
     "image_source": "Unsplash",
-    "tag": "Study essential"
-  },
-  {
-    "id": "PRD023",
-    "name": "Classic Fiction Collection",
-    "category_id": "CAT005",
-    "price": 599,
-    "mrp": 899,
-    "discount_percent": 33,
-    "rating": 4.5,
-    "active": true,
-    "image": "https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=900&h=900&q=88",
-    "image_alt": "Classic Fiction Collection product photograph",
-    "image_source": "Unsplash",
-    "tag": "Gift pick"
+    "tag": "Study essential",
+    "gender": null,
+    "catalog_group": "other",
+    "description": "Hardcover Notebook Set — a selected QUICK SHOPPING product for everyday use.",
+    "brand": "QUICK SHOPPING"
   },
   {
     "id": "PRD024",
     "name": "Stainless Steel Water Bottle",
-    "category_id": "CAT003",
+    "category_id": "CAT006",
     "price": 599,
     "mrp": 999,
     "discount_percent": 40,
@@ -339,12 +407,16 @@
     "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=900&h=900&q=88",
     "image_alt": "Stainless Steel Water Bottle product photograph",
     "image_source": "Unsplash",
-    "tag": "Daily essential"
+    "tag": "Daily essential",
+    "gender": null,
+    "catalog_group": "other",
+    "description": "Stainless Steel Water Bottle — a selected QUICK SHOPPING product for everyday use.",
+    "brand": "QUICK SHOPPING"
   },
   {
     "id": "PRD025",
     "name": "Women's Casual Linen Shirt",
-    "category_id": "CAT001",
+    "category_id": "CAT008",
     "price": 899,
     "mrp": 1499,
     "discount_percent": 40,
@@ -354,7 +426,10 @@
     "image_alt": "Women's Casual Linen Shirt product photograph",
     "image_source": "Unsplash",
     "tag": "New arrival",
-    "gender": "female"
+    "gender": "female",
+    "catalog_group": "womens-clothing",
+    "description": "Women's Casual Linen Shirt — a selected QUICK SHOPPING product for everyday use.",
+    "brand": "QUICK STYLE"
   },
   {
     "id": "PRD026",
@@ -369,25 +444,14 @@
     "image_alt": "Men's Slim Fit Chinos product photograph",
     "image_source": "Unsplash",
     "tag": "Popular",
-    "gender": "male"
-  },
-  {
-    "id": "PRD027",
-    "name": "Women's Everyday Handbag",
-    "category_id": "CAT001",
-    "price": 1499,
-    "mrp": 2499,
-    "discount_percent": 40,
-    "rating": 4.6,
-    "active": true,
-    "image": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=900&h=900&q=88",
-    "image_alt": "Women's Everyday Handbag product photograph",
-    "image_source": "Unsplash",
-    "tag": "Trending"
+    "gender": "male",
+    "catalog_group": "mens-clothing",
+    "description": "Men's Slim Fit Chinos — a selected QUICK SHOPPING product for everyday use.",
+    "brand": "QUICK STYLE"
   },
   {
     "id": "PRD029",
-    "name": "5G Smartphone 256GB",
+    "name": "QUICK Pulse 5G 256GB",
     "category_id": "CAT002",
     "price": 24999,
     "mrp": 29999,
@@ -397,11 +461,15 @@
     "image": "https://images.unsplash.com/photo-1511707267537-b85faf0005b2?auto=format&fit=crop&w=900&h=900&q=88",
     "image_alt": "5G Smartphone 256GB product photograph",
     "image_source": "Unsplash",
-    "tag": "Featured"
+    "tag": "Featured",
+    "gender": null,
+    "catalog_group": "smartphones",
+    "brand": "QUICK",
+    "description": "A performance-focused 5G smartphone with 256GB storage."
   },
   {
     "id": "PRD030",
-    "name": "Compact Android Phone",
+    "name": "QUICK Mini 5G 128GB",
     "category_id": "CAT002",
     "price": 10999,
     "mrp": 14999,
@@ -411,35 +479,11 @@
     "image": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?auto=format&fit=crop&w=900&h=900&q=88",
     "image_alt": "Compact Android Phone product photograph",
     "image_source": "Unsplash",
-    "tag": "Value pick"
-  },
-  {
-    "id": "PRD031",
-    "name": "Smartphone Fast Charger 30W",
-    "category_id": "CAT002",
-    "price": 799,
-    "mrp": 1299,
-    "discount_percent": 38,
-    "rating": 4.3,
-    "active": true,
-    "image": "https://images.unsplash.com/photo-1583394838336-acd977736f90?auto=format&fit=crop&w=900&h=900&q=88",
-    "image_alt": "Smartphone Fast Charger 30W product photograph",
-    "image_source": "Unsplash",
-    "tag": "Daily essential"
-  },
-  {
-    "id": "PRD032",
-    "name": "Protective Phone Case",
-    "category_id": "CAT002",
-    "price": 399,
-    "mrp": 699,
-    "discount_percent": 43,
-    "rating": 4.2,
-    "active": true,
-    "image": "https://images.unsplash.com/photo-1601593346740-925612772716?auto=format&fit=crop&w=900&h=900&q=88",
-    "image_alt": "Protective Phone Case product photograph",
-    "image_source": "Unsplash",
-    "tag": "New"
+    "tag": "Value pick",
+    "gender": null,
+    "catalog_group": "smartphones",
+    "brand": "QUICK",
+    "description": "A compact everyday smartphone with 128GB storage."
   },
   {
     "id": "PRD033",
@@ -453,49 +497,11 @@
     "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?auto=format&fit=crop&w=900&h=900&q=88",
     "image_alt": "Wireless Gaming Mouse product photograph",
     "image_source": "Unsplash",
-    "tag": "Gamer pick"
-  },
-  {
-    "id": "PRD034",
-    "name": "Mechanical Keyboard",
-    "category_id": "CAT003",
-    "price": 2499,
-    "mrp": 3499,
-    "discount_percent": 29,
-    "rating": 4.6,
-    "active": true,
-    "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=900&h=900&q=88",
-    "image_alt": "Mechanical Keyboard product photograph",
-    "image_source": "Unsplash",
-    "tag": "Trending"
-  },
-  {
-    "id": "PRD035",
-    "name": "Noise Cancelling Headphones",
-    "category_id": "CAT003",
-    "price": 3499,
-    "mrp": 4999,
-    "discount_percent": 30,
-    "rating": 4.7,
-    "active": true,
-    "image": "https://images.unsplash.com/photo-1546435770-a3e426bf472b?auto=format&fit=crop&w=900&h=900&q=88",
-    "image_alt": "Noise Cancelling Headphones product photograph",
-    "image_source": "Unsplash",
-    "tag": "Bestseller"
-  },
-  {
-    "id": "PRD036",
-    "name": "Portable SSD 1TB",
-    "category_id": "CAT003",
-    "price": 5999,
-    "mrp": 7999,
-    "discount_percent": 25,
-    "rating": 4.6,
-    "active": true,
-    "image": "https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?auto=format&fit=crop&w=900&h=900&q=88",
-    "image_alt": "Portable SSD 1TB product photograph",
-    "image_source": "Unsplash",
-    "tag": "Featured"
+    "tag": "Gamer pick",
+    "gender": null,
+    "catalog_group": "other",
+    "description": "Wireless Gaming Mouse — a selected QUICK SHOPPING product for everyday use.",
+    "brand": "QUICK SHOPPING"
   },
   {
     "id": "PRD037",
@@ -509,63 +515,11 @@
     "image": "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=900&h=900&q=88",
     "image_alt": "Adjustable Dumbbell Set product photograph",
     "image_source": "Unsplash",
-    "tag": "Fitness pick"
-  },
-  {
-    "id": "PRD038",
-    "name": "Badminton Racket Set",
-    "category_id": "CAT004",
-    "price": 1299,
-    "mrp": 1999,
-    "discount_percent": 35,
-    "rating": 4.4,
-    "active": true,
-    "image": "https://images.unsplash.com/photo-1626224583764-f87db24ac4ea?auto=format&fit=crop&w=900&h=900&q=88",
-    "image_alt": "Badminton Racket Set product photograph",
-    "image_source": "Unsplash",
-    "tag": "Popular"
-  },
-  {
-    "id": "PRD039",
-    "name": "Resistance Bands Kit",
-    "category_id": "CAT004",
-    "price": 499,
-    "mrp": 899,
-    "discount_percent": 44,
-    "rating": 4.3,
-    "active": true,
-    "image": "https://images.unsplash.com/photo-1598289431512-b97b0917affc?auto=format&fit=crop&w=900&h=900&q=88",
-    "image_alt": "Resistance Bands Kit product photograph",
-    "image_source": "Unsplash",
-    "tag": "Value pick"
-  },
-  {
-    "id": "PRD042",
-    "name": "Daily Planner Journal",
-    "category_id": "CAT005",
-    "price": 299,
-    "mrp": 499,
-    "discount_percent": 40,
-    "rating": 4.5,
-    "active": true,
-    "image": "https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=900&h=900&q=88",
-    "image_alt": "Daily Planner Journal product photograph",
-    "image_source": "Unsplash",
-    "tag": "Study essential"
-  },
-  {
-    "id": "PRD043",
-    "name": "World Atlas Illustrated",
-    "category_id": "CAT005",
-    "price": 549,
-    "mrp": 799,
-    "discount_percent": 31,
-    "rating": 4.6,
-    "active": true,
-    "image": "https://images.unsplash.com/photo-1524666041070-9b8768337c2f?auto=format&fit=crop&w=900&h=900&q=88",
-    "image_alt": "World Atlas Illustrated product photograph",
-    "image_source": "Unsplash",
-    "tag": "Reader favourite"
+    "tag": "Fitness pick",
+    "gender": null,
+    "catalog_group": "other",
+    "description": "Adjustable Dumbbell Set — a selected QUICK SHOPPING product for everyday use.",
+    "brand": "QUICK SHOPPING"
   },
   {
     "id": "PRD045",
@@ -581,7 +535,9 @@
     "image_alt": "Men's Classic Oxford Shirt product photograph",
     "image_source": "Unsplash",
     "tag": "New arrival",
-    "description": "Men's Classic Oxford Shirt. Fashion item for the QUICK SHOPPING virtual wardrobe."
+    "description": "Men's Classic Oxford Shirt. Fashion item for the QUICK SHOPPING virtual wardrobe.",
+    "catalog_group": "mens-clothing",
+    "brand": "QUICK STYLE"
   },
   {
     "id": "PRD046",
@@ -597,7 +553,9 @@
     "image_alt": "Men's Relaxed Fit Cargo Trousers product photograph",
     "image_source": "Unsplash",
     "tag": "New arrival",
-    "description": "Men's Relaxed Fit Cargo Trousers. Fashion item for the QUICK SHOPPING virtual wardrobe."
+    "description": "Men's Relaxed Fit Cargo Trousers. Fashion item for the QUICK SHOPPING virtual wardrobe.",
+    "catalog_group": "mens-clothing",
+    "brand": "QUICK STYLE"
   },
   {
     "id": "PRD049",
@@ -613,7 +571,9 @@
     "image_alt": "Men's Navy Casual Blazer product photograph",
     "image_source": "Unsplash",
     "tag": "New arrival",
-    "description": "Men's Navy Casual Blazer. Fashion item for the QUICK SHOPPING virtual wardrobe."
+    "description": "Men's Navy Casual Blazer. Fashion item for the QUICK SHOPPING virtual wardrobe.",
+    "catalog_group": "mens-clothing",
+    "brand": "QUICK STYLE"
   },
   {
     "id": "PRD050",
@@ -629,12 +589,14 @@
     "image_alt": "Men's Classic Denim Jeans product photograph",
     "image_source": "Unsplash",
     "tag": "New arrival",
-    "description": "Men's Classic Denim Jeans. Fashion item for the QUICK SHOPPING virtual wardrobe."
+    "description": "Men's Classic Denim Jeans. Fashion item for the QUICK SHOPPING virtual wardrobe.",
+    "catalog_group": "mens-clothing",
+    "brand": "QUICK STYLE"
   },
   {
     "id": "PRD051",
     "name": "Women's Floral Midi Dress",
-    "category_id": "CAT001",
+    "category_id": "CAT008",
     "gender": "female",
     "price": 1699,
     "mrp": 2800,
@@ -645,12 +607,14 @@
     "image_alt": "Women's Floral Midi Dress product photograph",
     "image_source": "Unsplash",
     "tag": "New arrival",
-    "description": "Women's Floral Midi Dress. Fashion item for the QUICK SHOPPING virtual wardrobe."
+    "description": "Women's Floral Midi Dress. Fashion item for the QUICK SHOPPING virtual wardrobe.",
+    "catalog_group": "womens-clothing",
+    "brand": "QUICK STYLE"
   },
   {
     "id": "PRD053",
     "name": "Women's High-Waist Wide-Leg Trousers",
-    "category_id": "CAT001",
+    "category_id": "CAT008",
     "gender": "female",
     "price": 1499,
     "mrp": 2500,
@@ -661,12 +625,14 @@
     "image_alt": "Women's High-Waist Wide-Leg Trousers product photograph",
     "image_source": "Unsplash",
     "tag": "New arrival",
-    "description": "Women's High-Waist Wide-Leg Trousers. Fashion item for the QUICK SHOPPING virtual wardrobe."
+    "description": "Women's High-Waist Wide-Leg Trousers. Fashion item for the QUICK SHOPPING virtual wardrobe.",
+    "catalog_group": "womens-clothing",
+    "brand": "QUICK STYLE"
   },
   {
     "id": "PRD054",
     "name": "Women's Cropped Denim Jacket",
-    "category_id": "CAT001",
+    "category_id": "CAT008",
     "gender": "female",
     "price": 1899,
     "mrp": 3100,
@@ -677,12 +643,14 @@
     "image_alt": "Women's Cropped Denim Jacket product photograph",
     "image_source": "Unsplash",
     "tag": "New arrival",
-    "description": "Women's Cropped Denim Jacket. Fashion item for the QUICK SHOPPING virtual wardrobe."
+    "description": "Women's Cropped Denim Jacket. Fashion item for the QUICK SHOPPING virtual wardrobe.",
+    "catalog_group": "womens-clothing",
+    "brand": "QUICK STYLE"
   },
   {
     "id": "PRD055",
     "name": "Women's Satin Evening Top",
-    "category_id": "CAT001",
+    "category_id": "CAT008",
     "gender": "female",
     "price": 1199,
     "mrp": 2000,
@@ -693,12 +661,14 @@
     "image_alt": "Women's Satin Evening Top product photograph",
     "image_source": "Unsplash",
     "tag": "New arrival",
-    "description": "Women's Satin Evening Top. Fashion item for the QUICK SHOPPING virtual wardrobe."
+    "description": "Women's Satin Evening Top. Fashion item for the QUICK SHOPPING virtual wardrobe.",
+    "catalog_group": "womens-clothing",
+    "brand": "QUICK STYLE"
   },
   {
     "id": "PRD056",
     "name": "Women's Pleated Midi Skirt",
-    "category_id": "CAT001",
+    "category_id": "CAT008",
     "gender": "female",
     "price": 1299,
     "mrp": 2100,
@@ -709,6 +679,217 @@
     "image_alt": "Women's Pleated Midi Skirt product photograph",
     "image_source": "Unsplash",
     "tag": "New arrival",
-    "description": "Women's Pleated Midi Skirt. Fashion item for the QUICK SHOPPING virtual wardrobe."
+    "description": "Women's Pleated Midi Skirt. Fashion item for the QUICK SHOPPING virtual wardrobe.",
+    "catalog_group": "womens-clothing",
+    "brand": "QUICK STYLE"
+  },
+  {
+    "id": "PRD057",
+    "name": "Men's Red Cotton Polo Shirt",
+    "category_id": "CAT001",
+    "price": 899,
+    "mrp": 1499,
+    "discount_percent": 40,
+    "rating": 4.5,
+    "active": true,
+    "image": "https://www.dellmoor.com/cdn/shop/files/749-2025-02-21-20-40-44-Red.png?v=1740170468",
+    "image_alt": "Red men's cotton polo shirt, front view",
+    "image_source": "Dellmoor",
+    "tag": "New arrival",
+    "catalog_group": "mens-clothing",
+    "gender": "male",
+    "brand": "QUICK STYLE",
+    "description": "A classic red cotton polo shirt with a neat collar and short sleeves."
+  },
+  {
+    "id": "PRD058",
+    "name": "Men's Beige Utility Jacket",
+    "category_id": "CAT001",
+    "price": 1899,
+    "mrp": 2999,
+    "discount_percent": 37,
+    "rating": 4.6,
+    "active": true,
+    "image": "https://shopkaraku.com/cdn/shop/files/3_feb4bd5b-dabe-4497-8bba-7c1e0aa97be7.jpg?crop=region&crop_height=1500&crop_left=0&crop_top=50&crop_width=1200&v=1748252723&width=925",
+    "image_alt": "Beige men's utility jacket styled with denim",
+    "image_source": "Karaku",
+    "tag": "Trending",
+    "catalog_group": "mens-clothing",
+    "gender": "male",
+    "brand": "QUICK STYLE",
+    "description": "A versatile beige utility jacket with a relaxed casual silhouette."
+  },
+  {
+    "id": "PRD059",
+    "name": "Women's Steel Grey Knit Cardigan",
+    "category_id": "CAT008",
+    "price": 1299,
+    "mrp": 2199,
+    "discount_percent": 41,
+    "rating": 4.5,
+    "active": true,
+    "image": "https://thebrandingstudio.com.au/wp-content/uploads/2023/06/4111_WOS_KNIT_CARDIGAN_STEEL_MARLE__09528.jpg",
+    "image_alt": "Steel grey women's knit cardigan with button front",
+    "image_source": "The Branding Studio",
+    "tag": "Bestseller",
+    "catalog_group": "womens-clothing",
+    "gender": "female",
+    "brand": "QUICK STYLE",
+    "description": "A soft steel-grey knit cardigan with a round neckline and button front."
+  },
+  {
+    "id": "PRD060",
+    "name": "Women's Beige Ribbed Cardigan",
+    "category_id": "CAT008",
+    "price": 1099,
+    "mrp": 1899,
+    "discount_percent": 42,
+    "rating": 4.4,
+    "active": true,
+    "image": "https://img.alicdn.com/bao/uploaded/i3/1939846126/O1CN01dwfk4h1v7l2eLit5F_%21%211939846126.jpg",
+    "image_alt": "Beige women's ribbed cardigan styled in a neutral outfit",
+    "image_source": "Product catalogue",
+    "tag": "New arrival",
+    "catalog_group": "womens-clothing",
+    "gender": "female",
+    "brand": "QUICK STYLE",
+    "description": "A beige ribbed-knit cardigan with a V-neckline and button front."
+  },
+  {
+    "id": "PRD061",
+    "name": "Women's Taupe Lace Blouse",
+    "category_id": "CAT008",
+    "price": 1499,
+    "mrp": 2499,
+    "discount_percent": 40,
+    "rating": 4.6,
+    "active": true,
+    "image": "https://theedgeclothing.com/cdn/shop/files/24365280_76be72fa-d5e9-4811-8156-f30a65a117e7.jpg?v=1759298218&width=500",
+    "image_alt": "Women's taupe lace blouse styled with matching trousers",
+    "image_source": "The Edge",
+    "tag": "Trending",
+    "catalog_group": "womens-clothing",
+    "gender": "female",
+    "brand": "QUICK STYLE",
+    "description": "A refined taupe blouse with delicate lace detailing."
+  },
+  {
+    "id": "PRD062",
+    "name": "Samsung Galaxy S24 256GB",
+    "category_id": "CAT002",
+    "price": 64999,
+    "mrp": 74999,
+    "discount_percent": 13,
+    "rating": 4.7,
+    "active": true,
+    "image": "https://images.unsplash.com/photo-1706372124814-417e2f0c3fe0?auto=format&fit=crop&w=900&h=900&q=88",
+    "image_alt": "Samsung Galaxy S24 smartphone rear product view",
+    "image_source": "Unsplash",
+    "tag": "Bestseller",
+    "catalog_group": "smartphones",
+    "brand": "Samsung",
+    "description": "Samsung Galaxy S24 smartphone with a multi-camera system and 256GB storage."
+  },
+  {
+    "id": "PRD063",
+    "name": "Apple iPhone 15 Pro 256GB",
+    "category_id": "CAT002",
+    "price": 109900,
+    "mrp": 134900,
+    "discount_percent": 19,
+    "rating": 4.8,
+    "active": true,
+    "image": "https://grest.in/cdn/shop/files/Frame_4_27.png?v=1775216337&width=1200",
+    "image_alt": "Apple iPhone 15 Pro front and rear product image",
+    "image_source": "Grest",
+    "tag": "Bestseller",
+    "catalog_group": "smartphones",
+    "brand": "Apple",
+    "description": "Apple iPhone 15 Pro with a titanium design and 256GB storage."
+  },
+  {
+    "id": "PRD064",
+    "name": "Samsung Galaxy Series 5G 128GB",
+    "category_id": "CAT002",
+    "price": 39999,
+    "mrp": 49999,
+    "discount_percent": 20,
+    "rating": 4.6,
+    "active": true,
+    "image": "https://images.unsplash.com/photo-1729514552998-cdb2975826cf?auto=format&fit=crop&w=900&h=900&q=88",
+    "image_alt": "Samsung Galaxy smartphones showing rear camera design",
+    "image_source": "Unsplash",
+    "tag": "Popular",
+    "catalog_group": "smartphones",
+    "brand": "Samsung",
+    "description": "A Samsung Galaxy 5G smartphone with a multi-camera rear design and 128GB storage."
+  },
+  {
+    "id": "PRD065",
+    "name": "Samsung Galaxy Z Fold5 256GB",
+    "category_id": "CAT002",
+    "price": 99999,
+    "mrp": 154999,
+    "discount_percent": 35,
+    "rating": 4.7,
+    "active": true,
+    "image": "https://images.unsplash.com/photo-1694123535847-ffc09315f588?auto=format&fit=crop&w=900&h=900&q=88",
+    "image_alt": "Samsung Galaxy Z Fold5 folded smartphone product photograph",
+    "image_source": "Unsplash",
+    "tag": "Featured",
+    "catalog_group": "smartphones",
+    "brand": "Samsung",
+    "description": "Samsung Galaxy Z Fold5 foldable smartphone with a large inner display and 256GB storage."
+  },
+  {
+    "id": "PRD066",
+    "name": "Apple iPhone 13 Pro 256GB",
+    "category_id": "CAT002",
+    "price": 54999,
+    "mrp": 69999,
+    "discount_percent": 21,
+    "rating": 4.6,
+    "active": true,
+    "image": "https://buy.gazelle.com/cdn/shop/files/iPhone_13_Pro_-_Graphite_-_Flat-cropped_f9bad6c4-4439-44f5-93fb-85eae990c485.jpg?v=1757019151&width=1946",
+    "image_alt": "Graphite Apple iPhone 13 Pro front and rear product image",
+    "image_source": "Gazelle",
+    "tag": "Popular",
+    "catalog_group": "smartphones",
+    "brand": "Apple",
+    "description": "Apple iPhone 13 Pro in graphite with a triple-camera system and 256GB storage."
+  },
+  {
+    "id": "PRD067",
+    "name": "Samsung Galaxy Android 128GB",
+    "category_id": "CAT002",
+    "price": 21999,
+    "mrp": 27999,
+    "discount_percent": 21,
+    "rating": 4.4,
+    "active": true,
+    "image": "https://images.unsplash.com/photo-1586898633445-fc34716255b2?auto=format&fit=crop&w=900&h=900&q=88",
+    "image_alt": "White Samsung Android smartphone product photograph",
+    "image_source": "Unsplash",
+    "tag": "Value pick",
+    "catalog_group": "smartphones",
+    "brand": "Samsung",
+    "description": "A Samsung Android smartphone with a clean design and 128GB storage."
+  },
+  {
+    "id": "PRD068",
+    "name": "Stainless Steel Electric Kettle 1.7L",
+    "category_id": "CAT006",
+    "price": 1499,
+    "mrp": 2499,
+    "discount_percent": 40,
+    "rating": 4.4,
+    "active": true,
+    "image": "https://images.rawpixel.com/image_social_landscape/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIzLTEwL2xhdXJhc3RlZmFubzI2Nl9lbGVjdHJpY19zdGFpbmxlc3Nfc3RlZWxfa2V0dGxlX2lzb2xhdGVkX29uX3doaV8wZjE5ODQzZC0zOTJmLTQ1MzYtYjUwYy05MWFiZDA5YzJhNDJfMy5qcGc.jpg",
+    "image_alt": "Stainless steel electric kettle with black handle on white background",
+    "image_source": "Rawpixel",
+    "tag": "Home essential",
+    "catalog_group": "other",
+    "brand": "QUICK HOME",
+    "description": "A 1.7-litre stainless steel electric kettle with a practical handle."
   }
 ]
