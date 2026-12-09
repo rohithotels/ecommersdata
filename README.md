@@ -1,17 +1,20 @@
 # QUICK SHOPPING DATA
 
-This repository is reserved for the QUICK SHOPPING application's JSON data files and uploaded pictures.
+This repository stores sample JSON catalog data and product picture assets for the QUICK SHOPPING frontend.
 
 ## Structure
+- data/ — JSON collections for users, admins, products, categories, carts, wishlists, orders, order items, payments, addresses, reviews, coupons, inventory, delivery, notifications and settings.
+- pictures/products/ — generated product-category photographs.
+- pictures/users/ — reserved for profile pictures.
+- pictures/banners/ — reserved for homepage banner assets.
+- backups/ — placeholder only; do not commit production backups here.
 
-- `data/` — JSON files for users, admins, products, categories, carts, wishlists, orders, order items, payments, addresses, reviews, coupons, inventory, delivery, notifications and settings.
-- `pictures/products/` — product images.
-- `pictures/users/` — customer profile images.
-- `pictures/banners/` — homepage banners.
-- `backups/` — server-managed backups (do not commit live customer backups).
+## Current sample catalogue
+- data/products.json contains 16 demo product records.
+- data/categories.json contains Fashion, Mobile, Electronics, Sports and Books.
+- pictures/products/ contains fashion.jpg, mobile.jpg, electronics.jpg, sports.jpg and books.jpg.
 
-## Security warning
+## Security
+This repository is public. The JSON files contain demo data only. Never commit real customer names, contact details, addresses, password hashes, payment details, private profile images, API keys or production backups.
 
-This repository is public. Do not put real customer details, addresses, password hashes, orders, payment records, private uploads, API keys or production backups here. Use private/server-side storage with restricted permissions for production data.
-
-The browser frontend must call the PHP backend. Do not expose protected JSON data by fetching raw repository files directly from JavaScript.
+In production, keep live JSON files and uploaded customer images in protected GoDaddy server storage outside the public web root. The PHP backend should read/write those files and expose validated API endpoints. Browser JavaScript must not write directly to protected JSON data.
