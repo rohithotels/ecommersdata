@@ -386,20 +386,6 @@
     "tag": "Trending"
   },
   {
-    "id": "PRD028",
-    "name": "Unisex Classic Sneakers",
-    "category_id": "CAT001",
-    "price": 1799,
-    "mrp": 2999,
-    "discount_percent": 40,
-    "rating": 4.5,
-    "active": true,
-    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&h=900&q=88",
-    "image_alt": "Unisex Classic Sneakers product photograph",
-    "image_source": "Unsplash",
-    "tag": "Bestseller"
-  },
-  {
     "id": "PRD029",
     "name": "5G Smartphone 256GB",
     "category_id": "CAT002",
@@ -554,35 +540,6 @@
     "tag": "Value pick"
   },
   {
-    "id": "PRD040",
-    "name": "Sports Running T-Shirt",
-    "category_id": "CAT004",
-    "price": 699,
-    "mrp": 1199,
-    "discount_percent": 42,
-    "rating": 4.4,
-    "active": true,
-    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&h=900&q=88",
-    "image_alt": "Sports Running T-Shirt product photograph",
-    "image_source": "Unsplash",
-    "tag": "New arrival",
-    "gender": "male"
-  },
-  {
-    "id": "PRD041",
-    "name": "The Psychology of Money",
-    "category_id": "CAT005",
-    "price": 349,
-    "mrp": 499,
-    "discount_percent": 30,
-    "rating": 4.8,
-    "active": true,
-    "image": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=900&h=900&q=88",
-    "image_alt": "The Psychology of Money product photograph",
-    "image_source": "Unsplash",
-    "tag": "Bestseller"
-  },
-  {
     "id": "PRD042",
     "name": "Daily Planner Journal",
     "category_id": "CAT005",
@@ -609,20 +566,6 @@
     "image_alt": "World Atlas Illustrated product photograph",
     "image_source": "Unsplash",
     "tag": "Reader favourite"
-  },
-  {
-    "id": "PRD044",
-    "name": "Children's Storybook Set",
-    "category_id": "CAT005",
-    "price": 499,
-    "mrp": 799,
-    "discount_percent": 38,
-    "rating": 4.7,
-    "active": true,
-    "image": "https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=900&h=900&q=88",
-    "image_alt": "Children's Storybook Set product photograph",
-    "image_source": "Unsplash",
-    "tag": "Gift pick"
   },
   {
     "id": "PRD045",
@@ -655,38 +598,6 @@
     "image_source": "Unsplash",
     "tag": "New arrival",
     "description": "Men's Relaxed Fit Cargo Trousers. Fashion item for the QUICK SHOPPING virtual wardrobe."
-  },
-  {
-    "id": "PRD047",
-    "name": "Men's Minimal Bomber Jacket",
-    "category_id": "CAT001",
-    "gender": "male",
-    "price": 2199,
-    "mrp": 3600,
-    "discount_percent": 39,
-    "rating": 4.5,
-    "active": true,
-    "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=1000&h=1000&q=90",
-    "image_alt": "Men's Minimal Bomber Jacket product photograph",
-    "image_source": "Unsplash",
-    "tag": "New arrival",
-    "description": "Men's Minimal Bomber Jacket. Fashion item for the QUICK SHOPPING virtual wardrobe."
-  },
-  {
-    "id": "PRD048",
-    "name": "Men's Graphic Streetwear Tee",
-    "category_id": "CAT001",
-    "gender": "male",
-    "price": 799,
-    "mrp": 1300,
-    "discount_percent": 39,
-    "rating": 4.5,
-    "active": true,
-    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=1000&h=1000&q=90",
-    "image_alt": "Men's Graphic Streetwear Tee product photograph",
-    "image_source": "Unsplash",
-    "tag": "New arrival",
-    "description": "Men's Graphic Streetwear Tee. Fashion item for the QUICK SHOPPING virtual wardrobe."
   },
   {
     "id": "PRD049",
@@ -735,22 +646,6 @@
     "image_source": "Unsplash",
     "tag": "New arrival",
     "description": "Women's Floral Midi Dress. Fashion item for the QUICK SHOPPING virtual wardrobe."
-  },
-  {
-    "id": "PRD052",
-    "name": "Women's Soft Knit Cardigan",
-    "category_id": "CAT001",
-    "gender": "female",
-    "price": 1399,
-    "mrp": 2300,
-    "discount_percent": 39,
-    "rating": 4.5,
-    "active": true,
-    "image": "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=1000&h=1000&q=90",
-    "image_alt": "Women's Soft Knit Cardigan product photograph",
-    "image_source": "Unsplash",
-    "tag": "New arrival",
-    "description": "Women's Soft Knit Cardigan. Fashion item for the QUICK SHOPPING virtual wardrobe."
   },
   {
     "id": "PRD053",
