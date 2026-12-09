@@ -1,16 +1,23 @@
 [
   {
     "id": "CAT001",
-    "name": "Fashion",
-    "slug": "fashion",
+    "name": "Men's Clothing",
+    "slug": "mens-clothing",
     "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&h=900&q=88",
     "active": true
   },
   {
+    "id": "CAT008",
+    "name": "Women's Clothing",
+    "slug": "womens-clothing",
+    "image": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=900&h=900&q=88",
+    "active": true
+  },
+  {
     "id": "CAT002",
-    "name": "Mobile",
-    "slug": "mobile",
-    "image": "https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?auto=format&fit=crop&w=900&h=900&q=88",
+    "name": "Smartphones",
+    "slug": "smartphones",
+    "image": "https://images.unsplash.com/photo-1706372124814-417e2f0c3fe0?auto=format&fit=crop&w=900&h=900&q=88",
     "active": true
   },
   {
@@ -32,6 +39,20 @@
     "name": "Books",
     "slug": "books",
     "image": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=900&h=900&q=88",
+    "active": true
+  },
+  {
+    "id": "CAT006",
+    "name": "Home & Kitchen",
+    "slug": "home-kitchen",
+    "image": "https://images.rawpixel.com/image_social_landscape/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIzLTEwL2xhdXJhc3RlZmFubzI2Nl9lbGVjdHJpY19zdGFpbmxlc3Nfc3RlZWxfa2V0dGxlX2lzb2xhdGVkX29uX3doaV8wZjE5ODQzZC0zOTJmLTQ1MzYtYjUwYy05MWFiZDA5YzJhNDJfMy5qcGc.jpg",
+    "active": true
+  },
+  {
+    "id": "CAT007",
+    "name": "Accessories",
+    "slug": "accessories",
+    "image": "https://images.unsplash.com/photo-1622560480605-d83c853bc5c3?auto=format&fit=crop&w=900&h=900&q=88",
     "active": true
   }
 ]
