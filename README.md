@@ -10,8 +10,8 @@ This repository stores sample JSON catalog data and product picture assets for t
 - backups/ — placeholder only; do not commit production backups here.
 
 ## Current sample catalogue
-- data/products.json contains 49 active demo product records after duplicate-image cleanup.
-- data/categories.json contains Fashion, Mobile, Electronics, Sports and Books.
+- data/products.json contains exactly 50 active demo product records.
+- data/categories.json contains eight categories: Men's Clothing, Women's Clothing, Smartphones, Electronics, Sports, Books, Home & Kitchen and Accessories.
 - pictures/products/ contains fashion.jpg, mobile.jpg, electronics.jpg, sports.jpg and books.jpg.
 
 ## Security
@@ -21,8 +21,8 @@ In production, keep live JSON files and uploaded customer images in protected Go
 
 ## Product catalogue and images
 
-- The catalogue currently contains 49 unique-image sample products across Fashion, Mobile, Electronics, Sports and Books.
-- Each active product has a distinct image URL in `data/products.json`; repeated product photographs have been removed.
-- Product images are checked by the storefront before products appear; products whose primary image cannot load are excluded from the homepage, results and product-detail page.
-- Sample prices and demo ratings are illustrative and should be replaced with actual store inventory and verified prices before launch.
+- The catalogue contains 10 men's clothing products, 10 women's clothing products, 10 smartphones and 20 other products.
+- Each active product has a distinct image URL, descriptive alt text, price, MRP, discount, rating and category assignment.
+- Product images are checked before appearing on the homepage, search results, product details and virtual try-on wardrobe.
+- Sample prices, ratings and discounts are illustrative demo catalogue values and should be replaced with verified store inventory before launch.
 - To self-host photographs, download images permitted by their source license into `pictures/products/` and replace each `image` URL with the corresponding repository path.
