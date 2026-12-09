@@ -10,7 +10,7 @@ This repository stores sample JSON catalog data and product picture assets for t
 - backups/ — placeholder only; do not commit production backups here.
 
 ## Current sample catalogue
-- data/products.json contains 16 demo product records.
+- data/products.json contains 44 demo product records (24 existing + 20 newly added).
 - data/categories.json contains Fashion, Mobile, Electronics, Sports and Books.
 - pictures/products/ contains fashion.jpg, mobile.jpg, electronics.jpg, sports.jpg and books.jpg.
 
@@ -21,8 +21,8 @@ In production, keep live JSON files and uploaded customer images in protected Go
 
 ## Product catalogue and images
 
-- The catalogue currently contains 24 sample products across Fashion, Mobile, Electronics, Sports and Books.
+- The catalogue currently contains 44 sample products across Fashion, Mobile, Electronics, Sports and Books.
 - Each product has its own image URL in `data/products.json`; product cards no longer reuse one generic category collage.
-- Product photographs are served from the Unsplash image CDN and are rendered in a consistent, contain-fit image area.
+- New product photographs are referenced from the Unsplash image CDN and are rendered in a consistent, contain-fit image area.
 - Sample prices and demo ratings are illustrative and should be replaced with actual store inventory and verified prices before launch.
 - To self-host photographs, download images permitted by their source license into `pictures/products/` and replace each `image` URL with the corresponding repository path.
