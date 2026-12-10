@@ -648,24 +648,6 @@
     "brand": "QUICK STYLE"
   },
   {
-    "id": "PRD055",
-    "name": "Women's Satin Evening Top",
-    "category_id": "CAT008",
-    "gender": "female",
-    "price": 1199,
-    "mrp": 2000,
-    "discount_percent": 40,
-    "rating": 4.5,
-    "active": true,
-    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1000&h=1000&q=90",
-    "image_alt": "Women's Satin Evening Top product photograph",
-    "image_source": "Unsplash",
-    "tag": "New arrival",
-    "description": "Women's Satin Evening Top. Fashion item for the QUICK SHOPPING virtual wardrobe.",
-    "catalog_group": "womens-clothing",
-    "brand": "QUICK STYLE"
-  },
-  {
     "id": "PRD056",
     "name": "Women's Pleated Midi Skirt",
     "category_id": "CAT008",
